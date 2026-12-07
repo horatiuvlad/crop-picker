@@ -13,7 +13,7 @@
   "dependencies": {
     "@expo/metro-runtime": "~58.0.17",
     "@horatiuvlad/crop-picker": "file:..",
-    "expo": "~58.1.0",
+    "expo": "~58.1.1",
     "expo-asset": "~58.0.21",
     "expo-image-manipulator": "~58.0.16",
     "expo-status-bar": "~58.0.5",
