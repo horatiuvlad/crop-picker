@@ -13,7 +13,8 @@
     },
     "android": {},
     "plugins": [
-      "expo-asset"
+      "expo-asset",
+      "expo-status-bar"
     ]
   }
 }
